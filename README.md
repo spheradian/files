@@ -7,10 +7,12 @@
 
 # Spheradian Files
 
-**A spatial file manager concept for [Spheradian](https://github.com/spheradian/spheradian): your folders as a city, and a Metroid-style sector map that shows where you are, where you are going, and what you are carrying.**
+**A file manager concept for the [Spheradian](https://github.com/spheradian/spheradian) desktop: your folders as a city, and a Metroid-style sector map that shows where you are, where you are going, and what you are carrying.**
 
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Status: prototype](https://img.shields.io/badge/status-concept%20prototype-yellow.svg)](#project-status)
+
+**[Website](https://spheradian.github.io/)** · **[Development progress](https://spheradian.github.io/progress/)**
 
 ---
 
@@ -77,23 +79,23 @@ Press **▶ Demo** in the flat view for a scripted tour of copy, cut, and paste 
 
 ## Project status
 
-**Concept prototype.** This repository currently holds a browser simulation used to explore the interaction design. It is not a working file manager and does not touch real files.
+**Concept prototype.** This repository currently holds a browser simulation used to explore the interaction design. It is not a working file manager and does not touch real files. The current work of the project is the desktop itself, and this concept is not part of its next releases.
 
 ## Roadmap
 
 - [x] Browser simulation of the city overview and the sector map
 - [ ] Interaction refinements: label collision handling, multi-selection, drag and drop onto map rooms
-- [ ] Native implementation in Rust and `wgpu`, sharing conventions with Spheradian
+- [ ] Native implementation in Rust, sharing conventions with Spheradian
 - [ ] Read-only access to a real directory tree, then real file operations
-- [ ] Integration as a component of the Spheradian session, with trust-domain colours on rooms
+- [ ] Integration into the Spheradian desktop, with the colours of its protection levels on rooms
 
 ## Relationship to Spheradian
 
-Spheradian is a spherical 3D desktop environment prototype. Like the file managers of other desktop environments, Spheradian Files lives in its own repository so it can evolve, be released, and be reviewed independently of the compositor.
+Spheradian is a desktop for Linux workstations, in development, where every window carries a badge drawn by the desktop. It has a fixed 2D desktop, and the 3D view here belongs only to this concept. Like the file managers of other desktop environments, Spheradian Files lives in its own repository so it can evolve, be released, and be reviewed independently of the compositor.
 
 ## Contributing
 
-Ideas and feedback on the interaction design are welcome through issues. All code, comments, documentation, and commit messages are written in English. See [AGENTS.md](AGENTS.md) for the rules that apply to automated contributors as well.
+Start ideas and questions as a [discussion](https://github.com/spheradian/spheradian/discussions), and report problems with the prototype as issues. The [contributing guide](https://github.com/spheradian/.github/blob/main/CONTRIBUTING.md) of the organization applies here. All code, comments, documentation, and commit messages are written in English. See [AGENTS.md](AGENTS.md) for the rules that apply to automated contributors as well.
 
 ## License
 
